@@ -1,0 +1,242 @@
+.smi {
+    width: 30px;
+    height: 30px;
+    /* border: 1px solid aqua; */
+
+    border-radius: 50%;
+    text-align: center;
+}
+
+.border-dotted-maroon {
+    border-bottom: 2px dotted maroon;
+
+}
+
+.top-txt a {
+    color: darkred;
+    text-decoration: none;
+}
+
+.top-txt a:hover {
+    color: rgb(177, 217, 116);
+}
+
+.mid-txt span {
+    color: darkred;
+}
+
+.btn-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.btn-maroon:hover {
+    color: white;
+    background-color: maroon;
+}
+.btn-maroon:checked{
+     color: white;
+    background-color: maroon;
+}
+.bg-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.notice-bg {
+    background-color: rgb(177, 217, 116);
+}
+
+.text-maroon {
+    color: maroon;
+}
+
+.mar a {
+    text-decoration: none;
+}
+
+.border-dash {
+    border-bottom: 2px dashed maroon;
+    border-top: 2px dashed maroon;
+}
+
+.notice a {
+    text-decoration: none;
+}
+
+.heading::after {
+    content: '';
+    height: 5px;
+    width: 70px;
+    background-color: rgb(63, 197, 22);
+    position: absolute;
+    margin-top: 44px;
+    left: 45%;
+}
+
+.heading::before {
+    content: '';
+    height: 3px;
+    width: 150px;
+    background-color: gray;
+    position: absolute;
+    margin-top: 45px;
+    left: 43%;
+}
+
+.he{
+    height: 250px;
+    box-shadow: 3px 6px 19px black;
+}
+.cr{
+    width: 18rem; 
+    height: 380px;
+    box-shadow: 3px 6px 19px black;
+}
+.cr:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+    box-shadow: 3px 6px 19px whitesmoke;
+}
+.pm {
+    height: 400px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.9), rgba(150, 0, 0, 0.9)), url('../imges/book.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 50vh;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    /* background: #444; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.sis{
+    height: 350px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.4), rgba(150, 0, 0, 0.4)), url('../imges/book.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 50vh;
+    background-attachment: fixed;
+    background-position: fixed;
+}
+
+.soe{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    text-align: center;
+    /* font-size: 50px; */
+}
+.soe i{
+    font-size: 50px;
+}
+.border-maroon{
+    border: 2px solid maroon;
+}
+.tis{
+    height:420px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.4), rgba(150, 0, 0, 0.4)), url('../imges/book.jpg');
+    background-position: center;
+    background-size: cover;
+    min-height: 50vh;
+    background-attachment: fixed;
+    background-position: fixed;
+}
+.fb{
+    border-top: 2px solid white;
+    width: 85%;
+}
+.fac a{
+    text-decoration: none;
+}
+.social-icon{
+    list-style: none;
+
+}
+.smi2{
+ width: 35px;
+ height: 35px;
+ border-radius: 50%;
+ text-align: center;
+ background-color: white;
+}
+.social-icon li a{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%; 
+    font-size: 20px;
+}
+.box{
+    width: 390px;
+    height: 250px;
+    overflow: hidden;
+}
+.box img{
+    height: 100%;
+    transition: 0.4s ease-in;
+}
+.icon{
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 20px;
+    color: white;
+    display: none;
+}
+.box:hover img{
+    transform: scale(1.1);
+    opacity: 0.5;
+}
+.box:hover .icon{
+    display: block;
+}
+
+.btne{
+    position: fixed;
+    top: 350px;
+    transform: rotate(90deg);
+    left: -50px;
+    animation: blink 2s infinite;
+}
+@keyframes blink {
+    0%{
+
+    }
+    50%{
+        background-color: maroon;
+        color: white;
+    }
+    75%{
+        background-color: rgb(237, 183, 5);
+        color: maroon;
+    }
+    100%{
+        background-color: maroon;
+        color: white;
+    }
+}
+.btn-arrow{
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+}
+.stick{
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
